@@ -25,4 +25,5 @@ export class EndpointServiceService {
    public FOOD = this.SERVER_URL + "/Food";
    public DEPARTMENT = this.SERVER_URL + "/Department";
    public RESULT = this.SERVER_URL + "/Result";
+   public SCHOLARSHIP = this.SERVER_URL + "/Scholarship";
 }

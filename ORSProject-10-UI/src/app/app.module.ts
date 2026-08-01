@@ -56,6 +56,8 @@ import { DepartmentComponent } from './department/department.component';
 import { DepratmentListComponent } from './department/depratment-list.component';
 import { ResultComponent } from './result/result.component';
 import { ResultListComponent } from './result/result-list.component';
+import { ScholarshipComponent } from './scholarship/scholarship.component';
+import { ScholarshipListComponent } from './scholarship/scholarship-list.component';
 
 export function HttpLoaderFactory(http: HttpClient) {
   return new TranslateHttpLoader(http);
@@ -107,7 +109,9 @@ export function HttpLoaderFactory(http: HttpClient) {
     DepartmentComponent,
     DepratmentListComponent,
     ResultComponent,
-    ResultListComponent
+    ResultListComponent,
+    ScholarshipComponent,
+    ScholarshipListComponent
   ],
   imports: [
     BrowserModule,

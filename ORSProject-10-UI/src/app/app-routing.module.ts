@@ -42,6 +42,8 @@ import { DepartmentComponent } from './department/department.component';
 import { DepratmentListComponent } from './department/depratment-list.component';
 import { ResultComponent } from './result/result.component';
 import { ResultListComponent } from './result/result-list.component';
+import { ScholarshipListComponent } from './scholarship/scholarship-list.component';
+import { ScholarshipComponent } from './scholarship/scholarship.component';
 
 const routes: Routes = [
   {
@@ -288,6 +290,18 @@ const routes: Routes = [
   {
     path: 'result/:id',
     component: ResultComponent
+  },
+  {
+    path: 'scholarship',
+    component: ScholarshipComponent
+  },
+  {
+    path: 'scholarship-list',
+    component: ScholarshipListComponent
+  },
+  {
+    path: 'scholarship/:id',
+    component: ScholarshipComponent
   }
 ];
 
