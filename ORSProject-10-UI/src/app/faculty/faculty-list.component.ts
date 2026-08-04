@@ -2,7 +2,7 @@ import { Component } from '@angular/core';
 import { ActivatedRoute } from '@angular/router';
 import { BaseListCtl } from '../base-list.component';
 import { ServiceLocatorService } from '../service-locator.service';
-
+// faculty-list
 @Component({
   selector: 'app-faculty-list',
   templateUrl: './faculty-list.component.html'

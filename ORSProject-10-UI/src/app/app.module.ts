@@ -59,9 +59,11 @@ import { ResultListComponent } from './result/result-list.component';
 import { ScholarshipComponent } from './scholarship/scholarship.component';
 import { ScholarshipListComponent } from './scholarship/scholarship-list.component';
 
+// App Module ts
 export function HttpLoaderFactory(http: HttpClient) {
   return new TranslateHttpLoader(http);
 }
+
 
 @NgModule({
   declarations: [

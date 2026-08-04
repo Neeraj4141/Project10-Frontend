@@ -45,6 +45,7 @@ import { ResultListComponent } from './result/result-list.component';
 import { ScholarshipListComponent } from './scholarship/scholarship-list.component';
 import { ScholarshipComponent } from './scholarship/scholarship.component';
 
+//App Routing Module
 const routes: Routes = [
   {
     path: '',

@@ -3,6 +3,7 @@ import { ActivatedRoute } from '@angular/router';
 import { BaseCtl } from '../base.component';
 import { ServiceLocatorService } from '../service-locator.service';
 
+//faculty
 @Component({
   selector: 'app-faculty',
   templateUrl: './faculty.component.html'
